@@ -1,0 +1,212 @@
+/* LIMPANDO FORMATAÇÕES E MELHORANDO A NAVEGAÇÃO DOS LINKS INT. */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    outline: none;
+    scroll-behavior: smooth;
+}
+
+/* VARIÁVEIS CSS */
+:root {
+    --primary-color: #6E414A;
+    --secondary-color: #F5DBE4;
+    --accent-color: #4A0814;
+    --dark-color: #3C0518;
+    --darker-color: #1F0021;
+}
+
+/* FORMATAÇÕES GERAIS */
+body {
+    font-size: 16px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--primary-color);
+    color: var(--accent-color);
+}
+
+/* HEADER */
+#header {
+    padding: 20px;
+    color: var(--secondary-color);
+    background: linear-gradient(var(--dark-color), var(--darker-color));
+    text-align: center;
+}
+
+#header a:link, #header a:visited {
+    padding: 8px 12px;
+    color: #f5dbe4bd;
+    text-decoration: none;
+}
+
+#header a:hover {
+    background-color: var(--accent-color);
+}
+
+#logo, #menu {
+    padding: 10px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+#titleprinc {
+    font-size: 50px;
+}
+
+#subtitlep {
+    font-size: 20px;
+}
+
+/* CONTEÚDO */
+#content {
+    max-width: 920px;
+    width: 90%;
+    margin: 0 auto;
+    padding: 20px 0;
+}
+
+#posts {
+    width: 100%;
+}
+
+h2 {
+    padding-bottom: 20px;
+    font-size: 28px;
+    color: var(--accent-color);
+}
+
+.post, section {
+    padding: 30px;
+    background: var(--secondary-color);
+    margin-bottom: 40px;
+    text-align: justify;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.datapost {
+    font-size: 14px;
+    padding-bottom: 10px;
+    margin-bottom: 10px;
+    display: block;
+    color: #666;
+}
+
+img {
+    max-width: 70%;
+    height: auto;
+}
+
+.photos {
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    border-top: 1px solid var(--accent-color);
+}
+
+#perfil {
+    width: 200px;
+    border-radius: 50%;
+    border: 3px solid var(--accent-color);
+    object-fit: cover;
+}
+
+/*FORMATAÇÕES DO BTN LINK PORTFÓLIO*/
+.portfolio-btn {
+    display: inline-block;
+    padding: 15px 25px;
+    background-color: var(--accent-color);
+    color: var(--secondary-color);
+    border: none;
+    border-radius: 10px;
+    font-size: 18px;
+    font-weight: bold;
+    text-align: center;
+    text-decoration: none;
+    transition: background-color 0.3s, transform 0.3s;
+}
+
+.portfolio-btn:hover {
+    background-color: #6e0b1c;
+    transform: translateY(-2px);
+}
+
+/* FORMULÁRIO DE CONTATO */
+form {
+    max-width: 500px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+input[type="text"], input[type="email"], textarea {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+    transition: border-color 0.3s;
+}
+
+input[type="text"]:focus, input[type="email"]:focus, textarea:focus {
+    border-color: var(--accent-color);
+    outline: none;
+}
+
+input[type="submit"] {
+    background-color: var(--accent-color);
+    color: var(--secondary-color);
+    padding: 15px;
+    border: none;
+    cursor: pointer;
+    font-size: 18px;
+    font-weight: bold;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+}
+
+input[type="submit"]:hover {
+    background-color: #6e0b1c;
+}
+
+/* FOOTER */
+#footer {
+    padding: 15px;
+    background: var(--secondary-color);
+    color: var(--accent-color);
+    text-align: center;
+    clear: both;
+}
+
+/* MEDIA QUERIES PARA RESPONSIVIDADE */
+@media (max-width: 768px) {
+    #titleprinc {
+        font-size: 36px;
+    }
+    #perfil {
+        width: 150px;
+    }
+    #menu {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+    }
+}
+
+@media (max-width: 576px) {
+    h2 {
+        font-size: 24px;
+    }
+    .post, section {
+        padding: 20px;
+    }
+}
